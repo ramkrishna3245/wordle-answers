@@ -1993,4 +1993,5 @@ date,answer,puzzle_number,first_letter,last_letter,vowels,has_repeat
 2026-12-01,SAUCE,1992,S,E,3,false
 2026-12-02,DORKY,1993,D,Y,1,false
 2026-12-03,RADAR,1994,R,R,2,true
-2026-12-05,KNISH,1995,K,H,1,false
+2026-12-04,FIGHT,1995,F,T,1,false
+2026-12-05,KNISH,1996,K,H,1,false
