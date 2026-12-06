@@ -1995,3 +1995,4 @@ date,answer,puzzle_number,first_letter,last_letter,vowels,has_repeat
 2026-12-03,RADAR,1994,R,R,2,true
 2026-12-04,FIGHT,1995,F,T,1,false
 2026-12-05,KNISH,1996,K,H,1,false
+2026-12-06,RALLY,1997,R,Y,1,true
