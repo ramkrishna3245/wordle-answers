@@ -1,9 +1,9 @@
 {
   "meta": {
     "description": "Every Wordle answer by date, verified against the official feed.",
-    "count": 1998,
+    "count": 1999,
     "first_date": "2021-06-19",
-    "last_date": "2026-12-07",
+    "last_date": "2026-12-08",
     "puzzle_number_first": 1,
     "source": "https://anywordsolver.com/wordle-answer-statistics.html"
   },
@@ -2005,6 +2005,7 @@
     "2026-12-04": "FIGHT",
     "2026-12-05": "KNISH",
     "2026-12-06": "RALLY",
-    "2026-12-07": "DIODE"
+    "2026-12-07": "DIODE",
+    "2026-12-08": "SMOKY"
   }
 }
