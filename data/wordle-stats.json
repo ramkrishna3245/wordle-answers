@@ -1,11 +1,11 @@
 {
   "meta": {
-    "count": 1999,
-    "total_letters": 9995
+    "count": 2000,
+    "total_letters": 10000
   },
   "letter_frequency": {
     "E": {
-      "count": 1081,
+      "count": 1082,
       "percent": 10.82
     },
     "A": {
@@ -21,16 +21,16 @@
       "percent": 6.72
     },
     "T": {
-      "count": 650,
-      "percent": 6.5
+      "count": 651,
+      "percent": 6.51
     },
     "L": {
       "count": 617,
       "percent": 6.17
     },
     "I": {
-      "count": 570,
-      "percent": 5.7
+      "count": 571,
+      "percent": 5.71
     },
     "S": {
       "count": 563,
@@ -45,8 +45,8 @@
       "percent": 4.12
     },
     "U": {
-      "count": 397,
-      "percent": 3.97
+      "count": 398,
+      "percent": 3.98
     },
     "H": {
       "count": 345,
@@ -101,8 +101,8 @@
       "percent": 0.34
     },
     "Q": {
-      "count": 28,
-      "percent": 0.28
+      "count": 29,
+      "percent": 0.29
     },
     "J": {
       "count": 23,
@@ -112,7 +112,7 @@
   "first_letter": {
     "S": {
       "count": 301,
-      "percent": 15.06
+      "percent": 15.05
     },
     "C": {
       "count": 171,
@@ -190,11 +190,11 @@
       "count": 31,
       "percent": 1.55
     },
-    "K": {
-      "count": 21,
-      "percent": 1.05
-    },
     "Q": {
+      "count": 22,
+      "percent": 1.1
+    },
+    "K": {
       "count": 21,
       "percent": 1.05
     },
@@ -214,15 +214,15 @@
   "last_letter": {
     "E": {
       "count": 396,
-      "percent": 19.81
+      "percent": 19.8
     },
     "Y": {
       "count": 287,
-      "percent": 14.36
+      "percent": 14.35
     },
     "T": {
-      "count": 226,
-      "percent": 11.31
+      "count": 227,
+      "percent": 11.35
     },
     "R": {
       "count": 170,
@@ -312,15 +312,15 @@
     },
     "1": {
       "count": 623,
-      "percent": 31.17
+      "percent": 31.15
     },
     "2": {
       "count": 1159,
-      "percent": 57.98
+      "percent": 57.95
     },
     "3": {
-      "count": 206,
-      "percent": 10.31
+      "count": 207,
+      "percent": 10.35
     },
     "4": {
       "count": 3,
@@ -329,7 +329,7 @@
   },
   "repeated_letter": {
     "count": 622,
-    "percent": 31.12
+    "percent": 31.1
   },
   "distinct_words": 1967,
   "recycled_words": [
@@ -356,6 +356,7 @@
     "MAJOR",
     "MOTOR",
     "PROVE",
+    "QUIET",
     "SANDY",
     "SMILE",
     "SPICY",
@@ -375,8 +376,8 @@
       "percent": 1.15
     },
     "Q": {
-      "count": 28,
-      "percent": 1.4
+      "count": 29,
+      "percent": 1.45
     },
     "Z": {
       "count": 32,
