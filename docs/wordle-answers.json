@@ -1,9 +1,9 @@
 {
   "meta": {
     "description": "Every Wordle answer by date, verified against the official feed.",
-    "count": 2002,
+    "count": 2003,
     "first_date": "2021-06-19",
-    "last_date": "2026-12-11",
+    "last_date": "2026-12-12",
     "puzzle_number_first": 1,
     "source": "https://anywordsolver.com/wordle-answer-statistics.html"
   },
@@ -2009,6 +2009,7 @@
     "2026-12-08": "SMOKY",
     "2026-12-09": "QUIET",
     "2026-12-10": "SAPPY",
-    "2026-12-11": "ZILCH"
+    "2026-12-11": "ZILCH",
+    "2026-12-12": "AGAVE"
   }
 }
