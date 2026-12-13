@@ -1,19 +1,19 @@
 {
   "meta": {
-    "count": 2003,
-    "total_letters": 10015
+    "count": 2004,
+    "total_letters": 10020
   },
   "letter_frequency": {
     "E": {
-      "count": 1083,
-      "percent": 10.81
+      "count": 1084,
+      "percent": 10.82
     },
     "A": {
-      "count": 854,
+      "count": 855,
       "percent": 8.53
     },
     "R": {
-      "count": 767,
+      "count": 768,
       "percent": 7.66
     },
     "O": {
@@ -61,16 +61,16 @@
       "percent": 3.33
     },
     "P": {
-      "count": 311,
+      "count": 312,
       "percent": 3.11
     },
     "M": {
-      "count": 275,
+      "count": 276,
       "percent": 2.75
     },
     "G": {
       "count": 269,
-      "percent": 2.69
+      "percent": 2.68
     },
     "B": {
       "count": 237,
@@ -112,11 +112,11 @@
   "first_letter": {
     "S": {
       "count": 302,
-      "percent": 15.08
+      "percent": 15.07
     },
     "C": {
       "count": 171,
-      "percent": 8.54
+      "percent": 8.53
     },
     "B": {
       "count": 150,
@@ -151,8 +151,8 @@
       "percent": 4.74
     },
     "R": {
-      "count": 86,
-      "percent": 4.29
+      "count": 87,
+      "percent": 4.34
     },
     "L": {
       "count": 81,
@@ -164,11 +164,11 @@
     },
     "E": {
       "count": 63,
-      "percent": 3.15
+      "percent": 3.14
     },
     "H": {
       "count": 57,
-      "percent": 2.85
+      "percent": 2.84
     },
     "N": {
       "count": 35,
@@ -214,11 +214,11 @@
   "last_letter": {
     "E": {
       "count": 397,
-      "percent": 19.82
+      "percent": 19.81
     },
     "Y": {
       "count": 288,
-      "percent": 14.38
+      "percent": 14.37
     },
     "T": {
       "count": 227,
@@ -226,7 +226,7 @@
     },
     "R": {
       "count": 170,
-      "percent": 8.49
+      "percent": 8.48
     },
     "L": {
       "count": 139,
@@ -250,15 +250,15 @@
     },
     "A": {
       "count": 54,
-      "percent": 2.7
+      "percent": 2.69
     },
     "O": {
       "count": 53,
-      "percent": 2.65
+      "percent": 2.64
     },
     "P": {
-      "count": 48,
-      "percent": 2.4
+      "count": 49,
+      "percent": 2.45
     },
     "M": {
       "count": 34,
@@ -312,11 +312,11 @@
     },
     "1": {
       "count": 625,
-      "percent": 31.2
+      "percent": 31.19
     },
     "2": {
-      "count": 1159,
-      "percent": 57.86
+      "count": 1160,
+      "percent": 57.88
     },
     "3": {
       "count": 208,
@@ -329,9 +329,9 @@
   },
   "repeated_letter": {
     "count": 624,
-    "percent": 31.15
+    "percent": 31.14
   },
-  "distinct_words": 1970,
+  "distinct_words": 1971,
   "recycled_words": [
     "ACUTE",
     "AGREE",
