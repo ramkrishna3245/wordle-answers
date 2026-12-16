@@ -1,9 +1,9 @@
 {
   "meta": {
     "description": "Every Wordle answer by date, verified against the official feed.",
-    "count": 2005,
+    "count": 2006,
     "first_date": "2021-06-19",
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "puzzle_number_first": 1,
     "source": "https://anywordsolver.com/wordle-answer-statistics.html"
   },
@@ -2012,6 +2012,7 @@
     "2026-12-11": "ZILCH",
     "2026-12-12": "AGAVE",
     "2026-12-13": "REMAP",
-    "2026-12-14": "VISTA"
+    "2026-12-14": "VISTA",
+    "2026-12-15": "AFIRE"
   }
 }
