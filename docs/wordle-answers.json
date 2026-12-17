@@ -1,9 +1,9 @@
 {
   "meta": {
     "description": "Every Wordle answer by date, verified against the official feed.",
-    "count": 2007,
+    "count": 2008,
     "first_date": "2021-06-19",
-    "last_date": "2026-12-16",
+    "last_date": "2026-12-17",
     "puzzle_number_first": 1,
     "source": "https://anywordsolver.com/wordle-answer-statistics.html"
   },
@@ -2014,6 +2014,7 @@
     "2026-12-13": "REMAP",
     "2026-12-14": "VISTA",
     "2026-12-15": "AFIRE",
-    "2026-12-16": "LAYUP"
+    "2026-12-16": "LAYUP",
+    "2026-12-17": "VROOM"
   }
 }
