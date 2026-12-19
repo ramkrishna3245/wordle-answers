@@ -1,9 +1,9 @@
 {
   "meta": {
     "description": "Every Wordle answer by date, verified against the official feed.",
-    "count": 2009,
+    "count": 2010,
     "first_date": "2021-06-19",
-    "last_date": "2026-12-18",
+    "last_date": "2026-12-19",
     "puzzle_number_first": 1,
     "source": "https://anywordsolver.com/wordle-answer-statistics.html"
   },
@@ -2016,6 +2016,7 @@
     "2026-12-15": "AFIRE",
     "2026-12-16": "LAYUP",
     "2026-12-17": "VROOM",
-    "2026-12-18": "TREAD"
+    "2026-12-18": "TREAD",
+    "2026-12-19": "STUCK"
   }
 }
