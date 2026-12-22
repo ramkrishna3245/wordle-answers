@@ -1,24 +1,24 @@
 {
   "meta": {
-    "count": 2012,
-    "total_letters": 10060
+    "count": 2013,
+    "total_letters": 10065
   },
   "letter_frequency": {
     "E": {
-      "count": 1087,
+      "count": 1088,
       "percent": 10.81
     },
     "A": {
       "count": 859,
-      "percent": 8.54
+      "percent": 8.53
     },
     "R": {
       "count": 771,
       "percent": 7.66
     },
     "O": {
-      "count": 674,
-      "percent": 6.7
+      "count": 675,
+      "percent": 6.71
     },
     "T": {
       "count": 654,
@@ -30,31 +30,31 @@
     },
     "I": {
       "count": 574,
-      "percent": 5.71
+      "percent": 5.7
     },
     "S": {
       "count": 568,
-      "percent": 5.65
+      "percent": 5.64
     },
     "N": {
-      "count": 504,
-      "percent": 5.01
+      "count": 505,
+      "percent": 5.02
     },
     "C": {
       "count": 414,
-      "percent": 4.12
+      "percent": 4.11
     },
     "U": {
       "count": 402,
-      "percent": 4.0
+      "percent": 3.99
     },
     "H": {
       "count": 347,
       "percent": 3.45
     },
     "D": {
-      "count": 341,
-      "percent": 3.39
+      "count": 342,
+      "percent": 3.4
     },
     "Y": {
       "count": 335,
@@ -74,7 +74,7 @@
     },
     "B": {
       "count": 237,
-      "percent": 2.36
+      "percent": 2.35
     },
     "F": {
       "count": 200,
@@ -93,8 +93,8 @@
       "percent": 1.37
     },
     "Z": {
-      "count": 39,
-      "percent": 0.39
+      "count": 40,
+      "percent": 0.4
     },
     "X": {
       "count": 35,
@@ -112,15 +112,15 @@
   "first_letter": {
     "S": {
       "count": 303,
-      "percent": 15.06
+      "percent": 15.05
     },
     "C": {
       "count": 171,
-      "percent": 8.5
+      "percent": 8.49
     },
     "B": {
       "count": 150,
-      "percent": 7.46
+      "percent": 7.45
     },
     "T": {
       "count": 133,
@@ -136,7 +136,7 @@
     },
     "F": {
       "count": 111,
-      "percent": 5.52
+      "percent": 5.51
     },
     "G": {
       "count": 105,
@@ -147,8 +147,8 @@
       "percent": 4.87
     },
     "D": {
-      "count": 95,
-      "percent": 4.72
+      "count": 96,
+      "percent": 4.77
     },
     "R": {
       "count": 87,
@@ -156,7 +156,7 @@
     },
     "L": {
       "count": 82,
-      "percent": 4.08
+      "percent": 4.07
     },
     "W": {
       "count": 70,
@@ -214,7 +214,7 @@
   "last_letter": {
     "E": {
       "count": 398,
-      "percent": 19.78
+      "percent": 19.77
     },
     "Y": {
       "count": 288,
@@ -237,8 +237,8 @@
       "percent": 6.16
     },
     "N": {
-      "count": 113,
-      "percent": 5.62
+      "count": 114,
+      "percent": 5.66
     },
     "D": {
       "count": 100,
@@ -258,7 +258,7 @@
     },
     "P": {
       "count": 50,
-      "percent": 2.49
+      "percent": 2.48
     },
     "M": {
       "count": 35,
@@ -312,15 +312,15 @@
     },
     "1": {
       "count": 627,
-      "percent": 31.16
+      "percent": 31.15
     },
     "2": {
-      "count": 1165,
-      "percent": 57.9
+      "count": 1166,
+      "percent": 57.92
     },
     "3": {
       "count": 209,
-      "percent": 10.39
+      "percent": 10.38
     },
     "4": {
       "count": 3,
@@ -329,7 +329,7 @@
   },
   "repeated_letter": {
     "count": 625,
-    "percent": 31.06
+    "percent": 31.05
   },
   "distinct_words": 1979,
   "recycled_words": [
@@ -344,6 +344,7 @@
     "CLICK",
     "CLOCK",
     "COMET",
+    "DOZEN",
     "FEIGN",
     "FIRST",
     "FLUME",
@@ -380,8 +381,8 @@
       "percent": 1.44
     },
     "Z": {
-      "count": 33,
-      "percent": 1.64
+      "count": 34,
+      "percent": 1.69
     },
     "X": {
       "count": 35,
