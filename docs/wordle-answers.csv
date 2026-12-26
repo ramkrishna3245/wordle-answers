@@ -2015,3 +2015,4 @@ date,answer,puzzle_number,first_letter,last_letter,vowels,has_repeat
 2026-12-23,HEDGE,2014,H,E,2,true
 2026-12-24,ABODE,2015,A,E,3,false
 2026-12-25,SWIFT,2016,S,T,1,false
+2026-12-26,REACT,2017,R,T,2,false
