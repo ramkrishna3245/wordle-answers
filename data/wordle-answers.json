@@ -1,9 +1,9 @@
 {
   "meta": {
     "description": "Every Wordle answer by date, verified against the official feed.",
-    "count": 2017,
+    "count": 2018,
     "first_date": "2021-06-19",
-    "last_date": "2026-12-26",
+    "last_date": "2026-12-27",
     "puzzle_number_first": 1,
     "source": "https://anywordsolver.com/wordle-answer-statistics.html"
   },
@@ -2024,6 +2024,7 @@
     "2026-12-23": "HEDGE",
     "2026-12-24": "ABODE",
     "2026-12-25": "SWIFT",
-    "2026-12-26": "REACT"
+    "2026-12-26": "REACT",
+    "2026-12-27": "GUILT"
   }
 }
