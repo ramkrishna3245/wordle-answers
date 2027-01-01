@@ -1,9 +1,9 @@
 {
   "meta": {
     "description": "Every Wordle answer by date, verified against the official feed.",
-    "count": 2022,
+    "count": 2023,
     "first_date": "2021-06-19",
-    "last_date": "2026-12-31",
+    "last_date": "2027-01-01",
     "puzzle_number_first": 1,
     "source": "https://anywordsolver.com/wordle-answer-statistics.html"
   },
@@ -2029,6 +2029,7 @@
     "2026-12-28": "SLEET",
     "2026-12-29": "IMPLY",
     "2026-12-30": "TIMID",
-    "2026-12-31": "SHINY"
+    "2026-12-31": "SHINY",
+    "2027-01-01": "LYRIC"
   }
 }
